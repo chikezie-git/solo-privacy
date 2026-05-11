@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if page.title %}{{ page.title }} — {% endif %}SOLO</title>
+    <meta name="description" content="{{ site.description }}">
+    <style>
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+            font-size: 17px;
+            line-height: 1.55;
+            color: #22292B;
+            background: #F1F3F3;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin: 0 0 8px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            margin: 40px 0 12px;
+        }
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin: 28px 0 8px;
+        }
+        p, li {
+            color: #22292B;
+        }
+        ul {
+            padding-left: 22px;
+        }
+        li {
+            margin: 6px 0;
+        }
+        a {
+            color: #0066CC;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        strong {
+            font-weight: 600;
+        }
+        .last-updated {
+            color: #67787C;
+            font-size: 15px;
+            margin: 0 0 24px;
+        }
+        @media (prefers-color-scheme: dark) {
+            body {
+                color: #F9FBFB;
+                background: #161B1D;
+            }
+            p, li { color: #F9FBFB; }
+            .last-updated { color: #9CA8AB; }
+            a { color: #4D9DFF; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        {{ content }}
+    </div>
+</body>
+</html>
